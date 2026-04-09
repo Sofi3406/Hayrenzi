@@ -1,0 +1,21 @@
+node_modules/
+
+# Keep environment variables out of version control
+.env
+.env.*
+!.env.example
+
+# Prisma/client generation and local DB files
+/generated/prisma/
+prisma/dev.db
+prisma/dev.db-journal
+
+# Build/runtime artifacts
+dist/
+build/
+coverage/
+uploads/
+
+# Logs
+logs/
+*.log
